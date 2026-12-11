@@ -1,0 +1,521 @@
+﻿project_id,phase,start_date,planned_duration,planned_cost,planned_deliverables,actual_cost,actual_duration,actual_deliverables,project_type,country,region,entity_type
+1,Phase 1 - Planning,2018-01-16,196,50000,10,59600,196,10,Marketing - Launch of new product,Equateur,North and Latin America,Affiliate
+1,Phase 2 - Initiation,2018-01-31,15,100000,17,120700,7,16,Marketing - Launch of new product,Equateur,North and Latin America,Affiliate
+1,Phase 3 - Implementation,2018-04-17,197,150000,26,198700,176,25,Marketing - Launch of new product,Equateur,North and Latin America,Affiliate
+1,Phase 4 - Manufacturing,2018-10-10,61,450000,23,531300,64,23,Marketing - Launch of new product,Equateur,North and Latin America,Affiliate
+2,Phase 1 - Planning,2018-01-30,16,100000,6,86700,16,6,Marketing - Launch of new product,France,Western Europe,Affiliate
+2,Phase 2 - Initiation,2018-04-01,109,200000,27,171100,66,23,Marketing - Launch of new product,France,Western Europe,Affiliate
+2,Phase 3 - Implementation,2018-06-06,146,300000,18,269000,73,15,Marketing - Launch of new product,France,Western Europe,Affiliate
+2,Phase 4 - Manufacturing,2018-08-18,94,900000,20,765800,148,19,Marketing - Launch of new product,France,Western Europe,Affiliate
+3,Phase 1 - Planning,2018-03-03,91,50000,26,65800,124,26,Marketing - Launch of new product,Liban,Central/Eastern Europe-Middle East-Africa,Distributor
+3,Phase 2 - Initiation,2018-03-25,77,100000,18,122500,34,16,Marketing - Launch of new product,Liban,Central/Eastern Europe-Middle East-Africa,Distributor
+3,Phase 3 - Implementation,2018-04-28,169,150000,21,188500,178,18,Marketing - Launch of new product,Liban,Central/Eastern Europe-Middle East-Africa,Distributor
+3,Phase 4 - Manufacturing,2018-10-23,61,450000,8,556700,127,8,Marketing - Launch of new product,Liban,Central/Eastern Europe-Middle East-Africa,Distributor
+4,Phase 1 - Planning,2018-04-02,31,50000,20,65100,17,20,Marketing - Launch of new product,Egypte,Central/Eastern Europe-Middle East-Africa,Distributor
+4,Phase 2 - Initiation,2018-09-21,13,100000,20,128300,25,19,Marketing - Launch of new product,Egypte,Central/Eastern Europe-Middle East-Africa,Distributor
+4,Phase 3 - Implementation,2018-11-06,63,150000,32,180000,147,29,Marketing - Launch of new product,Egypte,Central/Eastern Europe-Middle East-Africa,Distributor
+4,Phase 4 - Manufacturing,2019-04-02,44,450000,23,579700,105,23,Marketing - Launch of new product,Egypte,Central/Eastern Europe-Middle East-Africa,Distributor
+5,Phase 1 - Planning,2018-01-19,11,50000,3,52600,25,3,Marketing - Launch of new product,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+5,Phase 2 - Initiation,2018-02-13,167,100000,21,95500,157,19,Marketing - Launch of new product,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+5,Phase 3 - Implementation,2018-03-05,197,150000,22,146200,62,22,Marketing - Launch of new product,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+5,Phase 4 - Manufacturing,2018-05-06,60,450000,13,465500,52,13,Marketing - Launch of new product,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+6,Phase 1 - Planning,2018-05-02,62,50000,19,59000,57,18,Marketing - Launch of new product,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+6,Phase 2 - Initiation,2018-06-28,158,100000,7,119100,183,6,Marketing - Launch of new product,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+6,Phase 3 - Implementation,2018-07-18,68,150000,13,192600,89,12,Marketing - Launch of new product,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+6,Phase 4 - Manufacturing,2018-10-15,30,450000,4,521500,58,4,Marketing - Launch of new product,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+7,Phase 1 - Planning,2018-02-16,190,100000,30,99500,151,28,Marketing - Launch of new product,Hollande,Western Europe,Affiliate
+7,Phase 2 - Initiation,2018-04-08,15,200000,30,205600,26,28,Marketing - Launch of new product,Hollande,Western Europe,Affiliate
+7,Phase 3 - Implementation,2018-06-06,162,300000,19,275400,143,19,Marketing - Launch of new product,Hollande,Western Europe,Affiliate
+7,Phase 4 - Manufacturing,2018-10-27,78,900000,19,850300,120,17,Marketing - Launch of new product,Hollande,Western Europe,Affiliate
+8,Phase 1 - Planning,2018-04-16,48,100000,28,103500,66,25,Marketing - Launch of new product,Allemagne,Western Europe,Affiliate
+8,Phase 2 - Initiation,2018-07-31,179,200000,5,209700,68,4,Marketing - Launch of new product,Allemagne,Western Europe,Affiliate
+8,Phase 3 - Implementation,2018-10-07,7,300000,10,302200,6,10,Marketing - Launch of new product,Allemagne,Western Europe,Affiliate
+8,Phase 4 - Manufacturing,2018-12-08,79,900000,18,887300,135,17,Marketing - Launch of new product,Allemagne,Western Europe,Affiliate
+9,Phase 1 - Planning,2018-01-27,173,100000,12,120500,135,10,Marketing - Launch of new product,Belgique,Western Europe,Affiliate
+9,Phase 2 - Initiation,2018-02-28,66,200000,21,222300,52,20,Marketing - Launch of new product,Belgique,Western Europe,Affiliate
+9,Phase 3 - Implementation,2018-04-21,9,300000,10,362400,4,9,Marketing - Launch of new product,Belgique,Western Europe,Affiliate
+9,Phase 4 - Manufacturing,2018-06-04,98,900000,3,1002800,73,3,Marketing - Launch of new product,Belgique,Western Europe,Affiliate
+10,Phase 1 - Planning,2018-02-01,95,33300,26,30400,132,25,Marketing - Launch of new product,Benin,Central/Eastern Europe-Middle East-Africa,Distributor
+10,Phase 2 - Initiation,2018-06-13,17,66700,29,58400,16,28,Marketing - Launch of new product,Benin,Central/Eastern Europe-Middle East-Africa,Distributor
+10,Phase 3 - Implementation,2018-11-24,46,100000,24,99600,31,22,Marketing - Launch of new product,Benin,Central/Eastern Europe-Middle East-Africa,Distributor
+10,Phase 4 - Manufacturing,2019-04-04,13,300000,4,282200,15,4,Marketing - Launch of new product,Benin,Central/Eastern Europe-Middle East-Africa,Distributor
+11,Phase 1 - Planning,2018-04-19,55,100000,4,115400,78,4,Marketing - Launch of new product,Italie,Western Europe,Affiliate
+11,Phase 2 - Initiation,2018-08-04,6,200000,13,216800,9,12,Marketing - Launch of new product,Italie,Western Europe,Affiliate
+11,Phase 3 - Implementation,2018-08-24,107,300000,17,345400,168,17,Marketing - Launch of new product,Italie,Western Europe,Affiliate
+11,Phase 4 - Manufacturing,2019-02-08,48,900000,11,995200,67,9,Marketing - Launch of new product,Italie,Western Europe,Affiliate
+12,Phase 1 - Planning,2018-03-10,11,50000,22,45200,8,20,Marketing - Launch of new product,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+12,Phase 2 - Initiation,2018-06-04,134,100000,4,88100,153,3,Marketing - Launch of new product,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+12,Phase 3 - Implementation,2018-11-04,148,150000,3,128000,144,3,Marketing - Launch of new product,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+12,Phase 4 - Manufacturing,2019-03-28,148,450000,22,438400,104,19,Marketing - Launch of new product,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+13,Phase 1 - Planning,2018-02-13,89,50000,19,45500,106,16,Marketing - Launch of new product,France,Western Europe,Affiliate
+13,Phase 2 - Initiation,2018-05-30,192,100000,7,85400,97,7,Marketing - Launch of new product,France,Western Europe,Affiliate
+13,Phase 3 - Implementation,2018-09-04,125,150000,26,128000,139,23,Marketing - Launch of new product,France,Western Europe,Affiliate
+13,Phase 4 - Manufacturing,2019-01-21,176,450000,22,412800,153,21,Marketing - Launch of new product,France,Western Europe,Affiliate
+14,Phase 1 - Planning,2018-04-13,191,50000,9,60500,150,9,Marketing - Launch of new product,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+14,Phase 2 - Initiation,2018-04-28,131,100000,31,122000,122,29,Marketing - Launch of new product,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+14,Phase 3 - Implementation,2018-05-02,1,150000,1,174700,14,1,Marketing - Launch of new product,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+14,Phase 4 - Manufacturing,2018-09-24,136,450000,20,574300,55,20,Marketing - Launch of new product,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+15,Phase 1 - Planning,2018-01-01,166,33300,22,33500,164,22,Marketing - Launch of new product,Burkina Faso,Central/Eastern Europe-Middle East-Africa,Distributor
+15,Phase 2 - Initiation,2018-01-19,159,66700,25,65000,171,22,Marketing - Launch of new product,Burkina Faso,Central/Eastern Europe-Middle East-Africa,Distributor
+15,Phase 3 - Implementation,2018-07-09,26,100000,32,103700,41,28,Marketing - Launch of new product,Burkina Faso,Central/Eastern Europe-Middle East-Africa,Distributor
+15,Phase 4 - Manufacturing,2018-09-28,110,300000,14,289300,71,13,Marketing - Launch of new product,Burkina Faso,Central/Eastern Europe-Middle East-Africa,Distributor
+16,Phase 1 - Planning,2018-02-07,30,33300,6,42700,25,6,Marketing - Launch of new product,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+16,Phase 2 - Initiation,2018-05-21,101,66700,7,92000,115,6,Marketing - Launch of new product,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+16,Phase 3 - Implementation,2018-09-13,152,100000,7,132700,100,6,Marketing - Launch of new product,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+16,Phase 4 - Manufacturing,2018-09-23,21,300000,6,399500,32,6,Marketing - Launch of new product,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+17,Phase 1 - Planning,2018-01-07,140,100000,26,101000,97,26,Marketing - Launch of new product,Espagne,Western Europe,Affiliate
+17,Phase 2 - Initiation,2018-04-14,174,200000,13,183900,67,12,Marketing - Launch of new product,Espagne,Western Europe,Affiliate
+17,Phase 3 - Implementation,2018-06-20,110,300000,28,311000,147,25,Marketing - Launch of new product,Espagne,Western Europe,Affiliate
+17,Phase 4 - Manufacturing,2018-11-14,72,900000,12,886200,61,12,Marketing - Launch of new product,Espagne,Western Europe,Affiliate
+18,Phase 1 - Planning,2018-04-04,89,33300,8,31000,64,8,Marketing - Launch of new product,Gabon,Central/Eastern Europe-Middle East-Africa,Distributor
+18,Phase 2 - Initiation,2018-06-07,178,66700,15,61900,65,13,Marketing - Launch of new product,Gabon,Central/Eastern Europe-Middle East-Africa,Distributor
+18,Phase 3 - Implementation,2018-08-11,34,100000,13,88400,41,13,Marketing - Launch of new product,Gabon,Central/Eastern Europe-Middle East-Africa,Distributor
+18,Phase 4 - Manufacturing,2018-09-21,119,300000,29,268500,100,28,Marketing - Launch of new product,Gabon,Central/Eastern Europe-Middle East-Africa,Distributor
+19,Phase 1 - Planning,2018-03-17,186,100000,29,97000,200,27,Marketing - Launch of new product,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+19,Phase 2 - Initiation,2018-04-05,115,200000,24,201100,155,21,Marketing - Launch of new product,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+19,Phase 3 - Implementation,2018-09-07,184,300000,17,302400,110,16,Marketing - Launch of new product,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+19,Phase 4 - Manufacturing,2018-12-26,145,900000,21,896500,144,18,Marketing - Launch of new product,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+20,Phase 1 - Planning,2018-01-25,125,50000,8,64600,125,7,Marketing - Launch of new product,Colombie,North and Latin America,Distributor
+20,Phase 2 - Initiation,2018-02-15,117,100000,23,121900,84,22,Marketing - Launch of new product,Colombie,North and Latin America,Distributor
+20,Phase 3 - Implementation,2018-05-10,54,150000,24,172800,99,24,Marketing - Launch of new product,Colombie,North and Latin America,Distributor
+20,Phase 4 - Manufacturing,2018-08-17,120,450000,30,545500,121,26,Marketing - Launch of new product,Colombie,North and Latin America,Distributor
+21,Phase 1 - Planning,2018-04-13,49,50000,8,55100,54,7,Marketing - Launch of new product,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+21,Phase 2 - Initiation,2018-06-06,60,100000,20,103000,70,18,Marketing - Launch of new product,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+21,Phase 3 - Implementation,2018-11-23,151,150000,24,158700,106,23,Marketing - Launch of new product,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+21,Phase 4 - Manufacturing,2019-03-09,177,450000,12,449100,145,11,Marketing - Launch of new product,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+22,Phase 1 - Planning,2018-03-06,175,50000,5,52100,139,4,Marketing - Launch of new product,Bresil,North and Latin America,Distributor
+22,Phase 2 - Initiation,2018-04-05,149,100000,3,109800,125,3,Marketing - Launch of new product,Bresil,North and Latin America,Distributor
+22,Phase 3 - Implementation,2018-08-08,198,150000,7,168300,154,6,Marketing - Launch of new product,Bresil,North and Latin America,Distributor
+22,Phase 4 - Manufacturing,2018-10-01,109,450000,27,467000,123,27,Marketing - Launch of new product,Bresil,North and Latin America,Distributor
+23,Phase 1 - Planning,2018-04-26,151,100000,6,130500,57,6,Marketing - Launch of new product,Suisse,Western Europe,Affiliate
+23,Phase 2 - Initiation,2018-06-22,16,200000,26,253400,7,25,Marketing - Launch of new product,Suisse,Western Europe,Affiliate
+23,Phase 3 - Implementation,2018-09-09,67,300000,3,339700,135,3,Marketing - Launch of new product,Suisse,Western Europe,Affiliate
+23,Phase 4 - Manufacturing,2019-01-22,14,900000,21,1173900,14,18,Marketing - Launch of new product,Suisse,Western Europe,Affiliate
+24,Phase 1 - Planning,2018-03-03,165,50000,13,52100,87,12,Marketing - Launch of new product,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+24,Phase 2 - Initiation,2018-04-21,125,100000,21,105700,132,19,Marketing - Launch of new product,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+24,Phase 3 - Implementation,2018-08-31,132,150000,21,154900,54,21,Marketing - Launch of new product,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+24,Phase 4 - Manufacturing,2018-10-24,189,450000,23,427200,165,20,Marketing - Launch of new product,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+25,Phase 1 - Planning,2018-02-05,20,33300,11,36400,30,10,Marketing - Launch of new product,Togo,Central/Eastern Europe-Middle East-Africa,Distributor
+25,Phase 2 - Initiation,2018-03-07,188,66700,11,73900,199,9,Marketing - Launch of new product,Togo,Central/Eastern Europe-Middle East-Africa,Distributor
+25,Phase 3 - Implementation,2018-03-15,102,100000,7,118900,63,6,Marketing - Launch of new product,Togo,Central/Eastern Europe-Middle East-Africa,Distributor
+25,Phase 4 - Manufacturing,2018-05-17,105,300000,6,325600,73,5,Marketing - Launch of new product,Togo,Central/Eastern Europe-Middle East-Africa,Distributor
+26,Phase 1 - Planning,2018-05-23,76,100000,31,107000,95,27,Marketing - Launch of new product,Allemagne,Western Europe,Affiliate
+26,Phase 2 - Initiation,2018-10-18,28,200000,3,230600,45,3,Marketing - Launch of new product,Allemagne,Western Europe,Affiliate
+26,Phase 3 - Implementation,2019-01-08,128,300000,27,317600,112,23,Marketing - Launch of new product,Allemagne,Western Europe,Affiliate
+26,Phase 4 - Manufacturing,2019-01-20,3,900000,6,938200,1,6,Marketing - Launch of new product,Allemagne,Western Europe,Affiliate
+27,Phase 1 - Planning,2018-02-19,60,50000,23,54300,99,22,Marketing - Launch of new product,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+27,Phase 2 - Initiation,2018-06-13,199,100000,12,96900,151,11,Marketing - Launch of new product,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+27,Phase 3 - Implementation,2018-11-11,57,150000,20,144400,28,19,Marketing - Launch of new product,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+27,Phase 4 - Manufacturing,2018-12-09,125,450000,18,440900,168,18,Marketing - Launch of new product,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+28,Phase 1 - Planning,2018-01-24,21,100000,14,98600,13,14,Marketing - Launch of new product,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+28,Phase 2 - Initiation,2018-06-08,94,200000,7,192600,51,6,Marketing - Launch of new product,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+28,Phase 3 - Implementation,2018-07-29,128,300000,17,323600,218,15,Marketing - Launch of new product,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+28,Phase 4 - Manufacturing,2018-08-26,91,900000,32,887100,32,30,Marketing - Launch of new product,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+29,Phase 1 - Planning,2018-03-08,7,50000,7,55100,14,7,Marketing - Launch of new product,Belgique,Western Europe,Affiliate
+29,Phase 2 - Initiation,2018-07-26,80,100000,5,112800,43,4,Marketing - Launch of new product,Belgique,Western Europe,Affiliate
+29,Phase 3 - Implementation,2018-09-07,117,150000,5,170900,116,4,Marketing - Launch of new product,Belgique,Western Europe,Affiliate
+29,Phase 4 - Manufacturing,2019-01-01,5,450000,16,558300,3,15,Marketing - Launch of new product,Belgique,Western Europe,Affiliate
+30,Phase 1 - Planning,2018-01-07,165,100000,20,98500,112,20,Marketing - Launch of new product,Canada,North and Latin America,Distributor
+30,Phase 2 - Initiation,2018-02-11,182,200000,11,215700,126,11,Marketing - Launch of new product,Canada,North and Latin America,Distributor
+30,Phase 3 - Implementation,2018-03-01,17,300000,8,320800,30,7,Marketing - Launch of new product,Canada,North and Latin America,Distributor
+30,Phase 4 - Manufacturing,2018-03-31,149,900000,23,901800,141,23,Marketing - Launch of new product,Canada,North and Latin America,Distributor
+31,Phase 1 - Planning,2018-04-12,26,100000,4,106400,36,4,Marketing - Launch of new product,Norvege,Western Europe,Distributor
+31,Phase 2 - Initiation,2018-06-13,76,200000,20,223800,50,18,Marketing - Launch of new product,Norvege,Western Europe,Distributor
+31,Phase 3 - Implementation,2018-11-10,94,300000,17,326700,54,17,Marketing - Launch of new product,Norvege,Western Europe,Distributor
+31,Phase 4 - Manufacturing,2019-01-03,86,900000,23,919400,49,22,Marketing - Launch of new product,Norvege,Western Europe,Distributor
+32,Phase 1 - Planning,2018-02-28,107,50000,10,63800,56,9,Marketing - Launch of new product,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+32,Phase 2 - Initiation,2018-03-09,76,100000,5,134200,25,4,Marketing - Launch of new product,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+32,Phase 3 - Implementation,2018-04-03,134,150000,25,176200,108,24,Marketing - Launch of new product,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+32,Phase 4 - Manufacturing,2018-07-20,34,450000,9,608200,21,8,Marketing - Launch of new product,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+33,Phase 1 - Planning,2018-03-31,53,50000,12,46100,53,11,Marketing - Launch of new product,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+33,Phase 2 - Initiation,2018-06-04,87,100000,21,84600,100,20,Marketing - Launch of new product,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+33,Phase 3 - Implementation,2018-06-16,45,150000,4,134600,62,4,Marketing - Launch of new product,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+33,Phase 4 - Manufacturing,2018-10-04,121,450000,11,419600,82,10,Marketing - Launch of new product,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+34,Phase 1 - Planning,2018-05-26,109,100000,12,112800,38,11,Marketing - Launch of new product,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+34,Phase 2 - Initiation,2018-07-03,153,200000,23,229100,128,20,Marketing - Launch of new product,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+34,Phase 3 - Implementation,2018-07-06,165,300000,15,318200,132,14,Marketing - Launch of new product,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+34,Phase 4 - Manufacturing,2018-11-15,181,900000,24,945400,99,23,Marketing - Launch of new product,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+35,Phase 1 - Planning,2018-03-02,25,100000,27,97200,30,23,Marketing - Launch of new product,Norvege,Western Europe,Distributor
+35,Phase 2 - Initiation,2018-04-01,195,200000,17,197200,96,16,Marketing - Launch of new product,Norvege,Western Europe,Distributor
+35,Phase 3 - Implementation,2018-07-06,54,300000,11,324900,77,10,Marketing - Launch of new product,Norvege,Western Europe,Distributor
+35,Phase 4 - Manufacturing,2018-09-21,79,900000,26,980800,122,26,Marketing - Launch of new product,Norvege,Western Europe,Distributor
+36,Phase 1 - Planning,2018-02-25,54,50000,8,50100,44,8,Marketing - Launch of new product,Portugal,Western Europe,Distributor
+36,Phase 2 - Initiation,2018-07-13,66,100000,3,105000,57,3,Marketing - Launch of new product,Portugal,Western Europe,Distributor
+36,Phase 3 - Implementation,2018-12-17,63,150000,25,160400,144,23,Marketing - Launch of new product,Portugal,Western Europe,Distributor
+36,Phase 4 - Manufacturing,2019-05-10,176,450000,26,506700,74,23,Marketing - Launch of new product,Portugal,Western Europe,Distributor
+37,Phase 1 - Planning,2018-01-24,19,50000,7,61600,12,6,Marketing - Launch of new product,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+37,Phase 2 - Initiation,2018-06-01,110,100000,11,119100,75,10,Marketing - Launch of new product,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+37,Phase 3 - Implementation,2018-08-15,137,150000,32,176400,92,32,Marketing - Launch of new product,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+37,Phase 4 - Manufacturing,2018-11-15,119,450000,8,573600,78,7,Marketing - Launch of new product,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+38,Phase 1 - Planning,2018-04-22,135,50000,14,47200,56,13,Marketing - Launch of new product,Grece,Western Europe,Affiliate
+38,Phase 2 - Initiation,2018-05-30,48,100000,26,88100,84,22,Marketing - Launch of new product,Grece,Western Europe,Affiliate
+38,Phase 3 - Implementation,2018-08-22,171,150000,23,145100,135,20,Marketing - Launch of new product,Grece,Western Europe,Affiliate
+38,Phase 4 - Manufacturing,2019-01-04,47,450000,6,389500,74,5,Marketing - Launch of new product,Grece,Western Europe,Affiliate
+39,Phase 1 - Planning,2018-02-16,38,100000,31,122100,16,27,Marketing - Launch of new product,Danemark,Western Europe,Distributor
+39,Phase 2 - Initiation,2018-07-26,173,200000,19,226700,148,18,Marketing - Launch of new product,Danemark,Western Europe,Distributor
+39,Phase 3 - Implementation,2018-12-21,21,300000,11,375700,12,10,Marketing - Launch of new product,Danemark,Western Europe,Distributor
+39,Phase 4 - Manufacturing,2019-04-21,162,900000,9,1041700,172,9,Marketing - Launch of new product,Danemark,Western Europe,Distributor
+40,Phase 1 - Planning,2018-04-28,142,33300,27,36200,198,26,Marketing - Launch of new product,Senegal,Central/Eastern Europe-Middle East-Africa,Distributor
+40,Phase 2 - Initiation,2018-05-19,91,66700,18,71800,121,17,Marketing - Launch of new product,Senegal,Central/Eastern Europe-Middle East-Africa,Distributor
+40,Phase 3 - Implementation,2018-09-17,175,100000,20,104900,90,19,Marketing - Launch of new product,Senegal,Central/Eastern Europe-Middle East-Africa,Distributor
+40,Phase 4 - Manufacturing,2018-12-16,54,300000,15,329500,54,15,Marketing - Launch of new product,Senegal,Central/Eastern Europe-Middle East-Africa,Distributor
+41,Phase 1 - Planning,2018-05-05,53,100000,29,124400,84,28,Marketing - Launch of new product,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+41,Phase 2 - Initiation,2018-07-28,89,200000,32,236300,100,28,Marketing - Launch of new product,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+41,Phase 3 - Implementation,2018-08-18,74,300000,23,363000,40,20,Marketing - Launch of new product,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+41,Phase 4 - Manufacturing,2018-08-22,140,900000,6,1012300,48,6,Marketing - Launch of new product,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+42,Phase 1 - Planning,2018-05-27,194,50000,9,60100,93,9,Marketing - Launch of new product,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+42,Phase 2 - Initiation,2018-08-28,183,100000,29,132400,86,26,Marketing - Launch of new product,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+42,Phase 3 - Implementation,2018-11-22,166,150000,13,193700,63,11,Marketing - Launch of new product,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+42,Phase 4 - Manufacturing,2019-01-24,33,450000,22,586700,18,21,Marketing - Launch of new product,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+43,Phase 1 - Planning,2018-02-24,4,100000,14,117500,9,14,Marketing - Launch of new product,Luxembourg,Western Europe,Affiliate
+43,Phase 2 - Initiation,2018-05-18,151,200000,7,260100,92,7,Marketing - Launch of new product,Luxembourg,Western Europe,Affiliate
+43,Phase 3 - Implementation,2018-08-18,187,300000,7,394000,129,6,Marketing - Launch of new product,Luxembourg,Western Europe,Affiliate
+43,Phase 4 - Manufacturing,2018-12-25,81,900000,6,1073400,50,6,Marketing - Launch of new product,Luxembourg,Western Europe,Affiliate
+44,Phase 1 - Planning,2018-02-27,117,50000,8,49600,56,8,Marketing - Launch of new product,Jordanie,Central/Eastern Europe-Middle East-Africa,Distributor
+44,Phase 2 - Initiation,2018-04-07,126,100000,6,103900,102,5,Marketing - Launch of new product,Jordanie,Central/Eastern Europe-Middle East-Africa,Distributor
+44,Phase 3 - Implementation,2018-04-19,71,150000,10,154000,166,10,Marketing - Launch of new product,Jordanie,Central/Eastern Europe-Middle East-Africa,Distributor
+44,Phase 4 - Manufacturing,2018-10-02,113,450000,23,444200,116,22,Marketing - Launch of new product,Jordanie,Central/Eastern Europe-Middle East-Africa,Distributor
+45,Phase 1 - Planning,2018-04-25,139,33300,13,42200,154,12,Marketing - Launch of new product,Gambie,Central/Eastern Europe-Middle East-Africa,Distributor
+45,Phase 2 - Initiation,2018-09-26,193,66700,10,90400,98,9,Marketing - Launch of new product,Gambie,Central/Eastern Europe-Middle East-Africa,Distributor
+45,Phase 3 - Implementation,2018-11-25,56,100000,28,126700,51,26,Marketing - Launch of new product,Gambie,Central/Eastern Europe-Middle East-Africa,Distributor
+45,Phase 4 - Manufacturing,2019-01-15,149,300000,28,366700,56,25,Marketing - Launch of new product,Gambie,Central/Eastern Europe-Middle East-Africa,Distributor
+46,Phase 1 - Planning,2018-04-20,10,50000,17,66600,12,16,Marketing - Launch of new product,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+46,Phase 2 - Initiation,2018-08-27,60,100000,19,128000,17,18,Marketing - Launch of new product,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+46,Phase 3 - Implementation,2019-02-19,184,150000,31,204600,106,31,Marketing - Launch of new product,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+46,Phase 4 - Manufacturing,2019-06-05,200,450000,7,609900,90,6,Marketing - Launch of new product,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+47,Phase 1 - Planning,2018-01-31,54,33300,32,32300,40,29,Marketing - Launch of new product,Niger,Central/Eastern Europe-Middle East-Africa,Distributor
+47,Phase 2 - Initiation,2018-03-12,152,66700,25,62100,180,22,Marketing - Launch of new product,Niger,Central/Eastern Europe-Middle East-Africa,Distributor
+47,Phase 3 - Implementation,2018-09-08,90,100000,28,83300,87,27,Marketing - Launch of new product,Niger,Central/Eastern Europe-Middle East-Africa,Distributor
+47,Phase 4 - Manufacturing,2018-12-04,49,300000,9,276000,40,9,Marketing - Launch of new product,Niger,Central/Eastern Europe-Middle East-Africa,Distributor
+48,Phase 1 - Planning,2018-04-08,66,100000,24,101200,27,21,Marketing - Launch of new product,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+48,Phase 2 - Initiation,2018-05-05,110,200000,27,207200,90,26,Marketing - Launch of new product,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+48,Phase 3 - Implementation,2018-08-03,178,300000,11,349800,119,10,Marketing - Launch of new product,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+48,Phase 4 - Manufacturing,2018-08-22,167,900000,32,959700,133,32,Marketing - Launch of new product,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+49,Phase 1 - Planning,2018-04-19,30,50000,32,56500,17,31,Marketing - Launch of new product,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+49,Phase 2 - Initiation,2018-10-08,84,100000,27,120400,41,26,Marketing - Launch of new product,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+49,Phase 3 - Implementation,2018-11-18,186,150000,31,163500,70,29,Marketing - Launch of new product,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+49,Phase 4 - Manufacturing,2019-01-27,86,450000,24,499700,39,21,Marketing - Launch of new product,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+50,Phase 1 - Planning,2018-05-27,158,50000,12,63500,62,11,Marketing - Launch of new product,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+50,Phase 2 - Initiation,2018-07-28,136,100000,25,131500,56,23,Marketing - Launch of new product,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+50,Phase 3 - Implementation,2018-09-22,121,150000,19,175700,40,19,Marketing - Launch of new product,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+50,Phase 4 - Manufacturing,2018-11-01,129,450000,10,574100,118,9,Marketing - Launch of new product,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+51,Phase 1 - Planning,2018-02-05,129,100000,12,113800,108,11,Marketing - Launch of new product,Suede,Western Europe,Distributor
+51,Phase 2 - Initiation,2018-05-24,138,200000,6,228100,56,5,Marketing - Launch of new product,Suede,Western Europe,Distributor
+51,Phase 3 - Implementation,2018-07-06,31,300000,7,347500,15,6,Marketing - Launch of new product,Suede,Western Europe,Distributor
+51,Phase 4 - Manufacturing,2018-12-11,76,900000,28,989000,133,24,Marketing - Launch of new product,Suede,Western Europe,Distributor
+52,Phase A - Initiation,2020-03-12,139,700,26,900,109,23,IT -  CRM Implementation,France,Western Europe,Affiliate
+52,Phase B - Preparation,2020-06-29,157,16100,24,21000,136,21,IT -  CRM Implementation,France,Western Europe,Affiliate
+52,Phase C - Development,2020-08-04,9,21000,23,24300,13,22,IT -  CRM Implementation,France,Western Europe,Affiliate
+52,Phase D - Testing,2020-12-19,48,5600,25,18700,58,23,IT -  CRM Implementation,France,Western Europe,Affiliate
+52,Phase E - Deployment,2021-03-14,161,115000,5,34800,114,4,IT -  CRM Implementation,France,Western Europe,Affiliate
+52,Phase F - Post-deployment,2021-07-06,26,2800,7,3200,36,7,IT -  CRM Implementation,France,Western Europe,Affiliate
+53,Phase A - Initiation,2020-04-23,38,700,10,700,44,9,IT -  CRM Implementation,Belgique,Western Europe,Affiliate
+53,Phase B - Preparation,2020-06-06,61,16100,31,16200,78,27,IT -  CRM Implementation,Belgique,Western Europe,Affiliate
+53,Phase C - Development,2020-10-11,39,21000,8,23000,70,8,IT -  CRM Implementation,Belgique,Western Europe,Affiliate
+53,Phase D - Testing,2020-12-30,15,5600,20,26100,26,19,IT -  CRM Implementation,Belgique,Western Europe,Affiliate
+53,Phase E - Deployment,2021-02-14,124,80000,28,25800,128,27,IT -  CRM Implementation,Belgique,Western Europe,Affiliate
+53,Phase F - Post-deployment,2021-06-21,111,2800,25,2900,106,24,IT -  CRM Implementation,Belgique,Western Europe,Affiliate
+54,Phase A - Initiation,2020-05-20,173,700,10,800,281,9,IT -  CRM Implementation,Hollande,Western Europe,Affiliate
+54,Phase B - Preparation,2020-06-17,29,16100,30,19100,52,27,IT -  CRM Implementation,Hollande,Western Europe,Affiliate
+54,Phase C - Development,2020-11-16,64,21000,4,24700,69,4,IT -  CRM Implementation,Hollande,Western Europe,Affiliate
+54,Phase D - Testing,2021-01-24,173,5600,17,16200,153,14,IT -  CRM Implementation,Hollande,Western Europe,Affiliate
+54,Phase E - Deployment,2021-06-25,52,50000,12,39100,79,11,IT -  CRM Implementation,Hollande,Western Europe,Affiliate
+54,Phase F - Post-deployment,2021-09-12,184,2800,20,3000,157,17,IT -  CRM Implementation,Hollande,Western Europe,Affiliate
+55,Phase A - Initiation,2020-01-15,68,700,29,800,44,27,IT -  CRM Implementation,Luxembourg,Western Europe,Affiliate
+55,Phase B - Preparation,2020-02-28,161,16100,7,19300,139,6,IT -  CRM Implementation,Luxembourg,Western Europe,Affiliate
+55,Phase C - Development,2020-07-17,66,21000,9,26000,31,9,IT -  CRM Implementation,Luxembourg,Western Europe,Affiliate
+55,Phase D - Testing,2020-08-17,153,5600,7,17500,84,6,IT -  CRM Implementation,Luxembourg,Western Europe,Affiliate
+55,Phase E - Deployment,2020-10-20,83,58000,26,24000,89,24,IT -  CRM Implementation,Luxembourg,Western Europe,Affiliate
+55,Phase F - Post-deployment,2021-01-17,19,2800,6,3300,12,6,IT -  CRM Implementation,Luxembourg,Western Europe,Affiliate
+56,Phase A - Initiation,2020-02-07,154,700,8,700,81,8,IT -  CRM Implementation,Italie,Western Europe,Affiliate
+56,Phase B - Preparation,2020-02-15,47,16100,32,14600,56,28,IT -  CRM Implementation,Italie,Western Europe,Affiliate
+56,Phase C - Development,2020-05-28,95,21000,4,18400,116,4,IT -  CRM Implementation,Italie,Western Europe,Affiliate
+56,Phase D - Testing,2020-09-21,12,5600,17,18000,9,15,IT -  CRM Implementation,Italie,Western Europe,Affiliate
+56,Phase E - Deployment,2020-12-23,160,33000,4,24300,174,4,IT -  CRM Implementation,Italie,Western Europe,Affiliate
+56,Phase F - Post-deployment,2021-06-14,124,2800,5,2800,153,4,IT -  CRM Implementation,Italie,Western Europe,Affiliate
+57,Phase A - Initiation,2020-05-04,157,700,13,700,165,12,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+57,Phase B - Preparation,2020-10-16,117,16100,7,14600,125,7,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+57,Phase C - Development,2021-03-30,127,21000,13,20900,133,13,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+57,Phase D - Testing,2021-05-02,25,5600,9,15400,29,8,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+57,Phase E - Deployment,2021-09-08,65,32000,26,48800,56,24,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+57,Phase F - Post-deployment,2021-11-03,200,2800,5,2700,88,4,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+58,Phase A - Initiation,2020-04-07,33,700,21,900,65,20,IT -  CRM Implementation,Espagne,Western Europe,Affiliate
+58,Phase B - Preparation,2020-06-21,73,16100,24,19400,103,24,IT -  CRM Implementation,Espagne,Western Europe,Affiliate
+58,Phase C - Development,2020-10-02,187,21000,13,23600,147,11,IT -  CRM Implementation,Espagne,Western Europe,Affiliate
+58,Phase D - Testing,2021-02-26,153,5600,25,17200,77,22,IT -  CRM Implementation,Espagne,Western Europe,Affiliate
+58,Phase E - Deployment,2021-05-13,36,73000,4,51100,36,3,IT -  CRM Implementation,Espagne,Western Europe,Affiliate
+58,Phase F - Post-deployment,2021-09-26,183,2800,30,3100,159,26,IT -  CRM Implementation,Espagne,Western Europe,Affiliate
+59,Phase A - Initiation,2020-03-07,18,400,6,400,28,6,IT -  CRM Implementation,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+59,Phase B - Preparation,2020-05-29,42,8100,5,12800,32,5,IT -  CRM Implementation,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+59,Phase C - Development,2020-06-30,42,10500,26,9400,38,25,IT -  CRM Implementation,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+59,Phase D - Testing,2020-11-15,121,2800,14,13700,129,13,IT -  CRM Implementation,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+59,Phase E - Deployment,2021-03-23,85,59000,30,47100,124,29,IT -  CRM Implementation,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+59,Phase F - Post-deployment,2021-07-25,7,1400,11,1300,15,9,IT -  CRM Implementation,Hongrie,Central/Eastern Europe-Middle East-Africa,Affiliate
+60,Phase A - Initiation,2020-03-03,177,400,14,400,85,12,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+60,Phase B - Preparation,2020-05-27,30,8100,10,13100,58,10,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+60,Phase C - Development,2020-11-01,80,10500,17,12100,59,16,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+60,Phase D - Testing,2021-04-08,169,2800,8,18300,175,8,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+60,Phase E - Deployment,2021-09-30,94,43000,29,23500,128,28,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+60,Phase F - Post-deployment,2021-10-28,151,1400,29,1500,146,27,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+61,Phase A - Initiation,2020-01-05,122,700,27,800,130,24,IT -  CRM Implementation,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+61,Phase B - Preparation,2020-02-04,65,16100,8,18000,49,8,IT -  CRM Implementation,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+61,Phase C - Development,2020-07-03,109,21000,23,23200,144,22,IT -  CRM Implementation,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+61,Phase D - Testing,2020-07-07,1,5600,2,19900,6,2,IT -  CRM Implementation,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+61,Phase E - Deployment,2020-07-13,99,47000,12,43600,67,12,IT -  CRM Implementation,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+61,Phase F - Post-deployment,2020-09-18,82,2800,27,2800,99,25,IT -  CRM Implementation,Republique Chèque,Central/Eastern Europe-Middle East-Africa,Affiliate
+62,Phase A - Initiation,2020-01-30,18,700,5,1000,31,4,IT -  CRM Implementation,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+62,Phase B - Preparation,2020-03-06,94,16100,6,21000,113,5,IT -  CRM Implementation,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+62,Phase C - Development,2020-03-09,151,21000,7,25800,77,7,IT -  CRM Implementation,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+62,Phase D - Testing,2020-05-25,106,5600,15,17900,57,14,IT -  CRM Implementation,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+62,Phase E - Deployment,2020-07-21,31,54000,18,44100,50,17,IT -  CRM Implementation,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+62,Phase F - Post-deployment,2020-10-09,31,2800,12,3400,36,11,IT -  CRM Implementation,Slovaquie,Central/Eastern Europe-Middle East-Africa,Affiliate
+63,Phase A - Initiation,2020-03-07,60,700,19,800,28,17,IT -  CRM Implementation,Allemagne,Western Europe,Affiliate
+63,Phase B - Preparation,2020-04-04,4,16100,7,17800,12,9,IT -  CRM Implementation,Allemagne,Western Europe,Affiliate
+63,Phase C - Development,2020-08-05,153,21000,17,23500,143,14,IT -  CRM Implementation,Allemagne,Western Europe,Affiliate
+63,Phase D - Testing,2020-12-26,85,5600,15,24500,129,15,IT -  CRM Implementation,Allemagne,Western Europe,Affiliate
+63,Phase E - Deployment,2021-01-24,176,32000,10,50900,138,9,IT -  CRM Implementation,Allemagne,Western Europe,Affiliate
+63,Phase F - Post-deployment,2021-03-02,104,2800,15,3200,121,13,IT -  CRM Implementation,Allemagne,Western Europe,Affiliate
+64,Phase A - Initiation,2020-01-17,63,400,4,400,71,3,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+64,Phase B - Preparation,2020-03-29,16,8100,25,11200,12,23,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+64,Phase C - Development,2020-08-03,198,10500,24,13500,124,23,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+64,Phase D - Testing,2020-08-27,176,2800,28,18600,119,27,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+64,Phase E - Deployment,2020-12-24,166,67000,23,55500,165,21,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+64,Phase F - Post-deployment,2021-06-06,193,1400,27,1800,105,23,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+65,Phase A - Initiation,2020-05-24,104,400,14,400,107,12,IT -  CRM Implementation,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+65,Phase B - Preparation,2020-09-08,173,8100,27,9500,123,25,IT -  CRM Implementation,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+65,Phase C - Development,2021-01-09,8,10500,10,12000,8,9,IT -  CRM Implementation,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+65,Phase D - Testing,2021-04-01,14,2800,10,16400,26,10,IT -  CRM Implementation,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+65,Phase E - Deployment,2021-05-27,29,25000,25,33200,53,25,IT -  CRM Implementation,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+65,Phase F - Post-deployment,2021-10-27,114,1400,19,1600,161,17,IT -  CRM Implementation,Croatie,Central/Eastern Europe-Middle East-Africa,Affiliate
+66,Phase A - Initiation,2020-01-02,20,700,21,900,13,20,IT -  CRM Implementation,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+66,Phase B - Preparation,2020-05-13,160,16100,13,21600,57,11,IT -  CRM Implementation,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+66,Phase C - Development,2020-07-09,79,21000,30,25400,60,27,IT -  CRM Implementation,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+66,Phase D - Testing,2020-12-16,129,5600,24,28500,148,20,IT -  CRM Implementation,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+66,Phase E - Deployment,2021-05-12,135,44000,18,27800,140,16,IT -  CRM Implementation,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+66,Phase F - Post-deployment,2021-09-29,195,2800,29,3700,93,26,IT -  CRM Implementation,Slovenie,Central/Eastern Europe-Middle East-Africa,Affiliate
+67,Phase A - Initiation,2020-01-05,14,400,32,400,7,32,IT -  CRM Implementation,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+67,Phase B - Preparation,2020-01-12,69,8100,17,8700,35,16,IT -  CRM Implementation,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+67,Phase C - Development,2020-02-16,144,10500,16,11100,63,14,IT -  CRM Implementation,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+67,Phase D - Testing,2020-04-20,140,2800,24,17700,96,23,IT -  CRM Implementation,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+67,Phase E - Deployment,2020-07-25,135,75000,27,52300,131,26,IT -  CRM Implementation,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+67,Phase F - Post-deployment,2020-09-11,79,1400,7,1600,89,6,IT -  CRM Implementation,Macedoine,Central/Eastern Europe-Middle East-Africa,Distributor
+68,Phase A - Initiation,2020-01-23,141,400,4,300,159,4,IT -  CRM Implementation,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+68,Phase B - Preparation,2020-07-01,164,8100,13,7900,128,13,IT -  CRM Implementation,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+68,Phase C - Development,2020-07-19,70,10500,10,10100,54,9,IT -  CRM Implementation,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+68,Phase D - Testing,2020-09-11,132,2800,4,18400,66,4,IT -  CRM Implementation,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+68,Phase E - Deployment,2020-11-16,92,36000,3,22000,120,3,IT -  CRM Implementation,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+68,Phase F - Post-deployment,2021-03-15,109,1400,22,1400,71,20,IT -  CRM Implementation,Albanie,Central/Eastern Europe-Middle East-Africa,Distributor
+69,Phase A - Initiation,2020-05-31,197,700,14,800,81,14,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+69,Phase B - Preparation,2020-08-20,193,16100,28,19100,134,27,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+69,Phase C - Development,2021-01-01,58,21000,4,22200,58,4,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+69,Phase D - Testing,2021-06-07,91,5600,16,22200,80,15,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+69,Phase E - Deployment,2021-08-26,27,79000,25,50400,17,22,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+69,Phase F - Post-deployment,2022-02-13,187,2800,31,3400,110,31,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+70,Phase A - Initiation,2020-05-11,134,400,19,400,98,18,IT -  CRM Implementation,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+70,Phase B - Preparation,2020-08-17,191,8100,7,9400,130,7,IT -  CRM Implementation,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+70,Phase C - Development,2020-12-25,35,10500,18,13200,42,17,IT -  CRM Implementation,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+70,Phase D - Testing,2021-02-05,1,2800,3,15200,5,3,IT -  CRM Implementation,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+70,Phase E - Deployment,2021-05-30,164,83000,6,36000,171,5,IT -  CRM Implementation,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+70,Phase F - Post-deployment,2021-11-17,60,1400,29,1600,77,29,IT -  CRM Implementation,Malte,Central/Eastern Europe-Middle East-Africa,Distributor
+71,Phase A - Initiation,2020-03-11,135,400,30,300,79,26,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+71,Phase B - Preparation,2020-05-29,152,8100,18,10000,173,16,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+71,Phase C - Development,2020-11-18,14,10500,30,10000,4,28,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+71,Phase D - Testing,2020-12-28,125,2800,14,14300,144,12,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+71,Phase E - Deployment,2021-02-10,95,46000,20,43800,124,17,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+71,Phase F - Post-deployment,2021-06-13,134,1400,14,1300,112,13,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+72,Phase A - Initiation,2020-05-11,193,400,32,500,151,30,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+72,Phase B - Preparation,2020-05-26,113,8100,24,9800,196,22,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+72,Phase C - Development,2020-06-01,86,10500,21,12900,80,18,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+72,Phase D - Testing,2020-08-20,75,2800,9,14300,64,9,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+72,Phase E - Deployment,2020-10-23,178,66000,31,27500,65,28,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+72,Phase F - Post-deployment,2020-12-27,3,1400,3,1800,5,3,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+73,Phase A - Initiation,2020-05-05,127,400,22,400,86,20,IT -  CRM Implementation,Portugal,Western Europe,Distributor
+73,Phase B - Preparation,2020-07-30,52,8100,8,9500,73,8,IT -  CRM Implementation,Portugal,Western Europe,Distributor
+73,Phase C - Development,2021-01-19,37,10500,4,12700,11,3,IT -  CRM Implementation,Portugal,Western Europe,Distributor
+73,Phase D - Testing,2021-05-09,52,2800,13,22500,73,11,IT -  CRM Implementation,Portugal,Western Europe,Distributor
+73,Phase E - Deployment,2021-07-21,53,40000,7,48100,19,6,IT -  CRM Implementation,Portugal,Western Europe,Distributor
+73,Phase F - Post-deployment,2021-08-09,89,1400,16,1600,102,16,IT -  CRM Implementation,Portugal,Western Europe,Distributor
+74,Phase A - Initiation,2020-01-14,158,400,27,400,129,25,IT -  CRM Implementation,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+74,Phase B - Preparation,2020-05-23,123,8100,10,8500,58,9,IT -  CRM Implementation,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+74,Phase C - Development,2020-07-20,181,10500,12,9900,233,11,IT -  CRM Implementation,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+74,Phase D - Testing,2020-08-22,154,2800,7,12700,117,6,IT -  CRM Implementation,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+74,Phase E - Deployment,2020-12-17,153,51000,8,41200,60,7,IT -  CRM Implementation,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+74,Phase F - Post-deployment,2021-02-15,172,1400,32,1400,113,32,IT -  CRM Implementation,Ukraine,Central/Eastern Europe-Middle East-Africa,Affiliate
+75,Phase A - Initiation,2020-03-20,8,700,4,700,8,3,IT -  CRM Implementation,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+75,Phase B - Preparation,2020-06-12,122,16100,32,15600,56,31,IT -  CRM Implementation,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+75,Phase C - Development,2020-08-07,132,21000,22,21200,124,19,IT -  CRM Implementation,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+75,Phase D - Testing,2020-12-09,104,5600,29,16300,73,26,IT -  CRM Implementation,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+75,Phase E - Deployment,2021-02-20,110,103000,8,51500,77,8,IT -  CRM Implementation,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+75,Phase F - Post-deployment,2021-05-07,69,2800,30,2700,97,26,IT -  CRM Implementation,Russie,Central/Eastern Europe-Middle East-Africa,Affiliate
+76,Phase A - Initiation,2020-03-23,31,400,14,500,45,13,IT -  CRM Implementation,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
+76,Phase B - Preparation,2020-09-14,196,8100,26,10500,120,25,IT -  CRM Implementation,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
+76,Phase C - Development,2021-01-12,145,10500,17,13600,138,15,IT -  CRM Implementation,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
+76,Phase D - Testing,2021-05-29,44,2800,8,13900,25,7,IT -  CRM Implementation,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
+76,Phase E - Deployment,2021-10-01,61,53000,14,46800,71,14,IT -  CRM Implementation,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
+76,Phase F - Post-deployment,2022-02-06,78,1400,30,1900,55,29,IT -  CRM Implementation,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
+77,Phase A - Initiation,2020-03-27,11,400,5,400,11,5,IT -  CRM Implementation,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+77,Phase B - Preparation,2020-07-22,134,8100,23,8700,129,20,IT -  CRM Implementation,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+77,Phase C - Development,2020-08-20,188,10500,15,10600,132,14,IT -  CRM Implementation,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+77,Phase D - Testing,2020-12-30,99,2800,18,17100,121,17,IT -  CRM Implementation,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+77,Phase E - Deployment,2021-06-08,166,33000,20,24300,102,19,IT -  CRM Implementation,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+77,Phase F - Post-deployment,2021-09-18,189,1400,11,1600,159,11,IT -  CRM Implementation,Lituanie,Central/Eastern Europe-Middle East-Africa,Affiliate
+78,Phase A - Initiation,2020-05-18,164,400,28,400,140,27,IT -  CRM Implementation,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+78,Phase B - Preparation,2020-10-05,101,8100,15,9500,128,9,IT -  CRM Implementation,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+78,Phase C - Development,2021-02-10,38,10500,21,11900,27,21,IT -  CRM Implementation,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+78,Phase D - Testing,2021-03-08,26,2800,15,21700,39,9,IT -  CRM Implementation,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+78,Phase E - Deployment,2021-04-16,31,37000,8,22500,58,8,IT -  CRM Implementation,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+78,Phase F - Post-deployment,2021-10-11,99,1400,11,1700,129,11,IT -  CRM Implementation,Estonie,Central/Eastern Europe-Middle East-Africa,Affiliate
+79,Phase A - Initiation,2020-02-05,127,700,14,800,109,9,IT -  CRM Implementation,Suede,Western Europe,Distributor
+79,Phase B - Preparation,2020-05-25,126,16100,30,18000,156,17,IT -  CRM Implementation,Suede,Western Europe,Distributor
+79,Phase C - Development,2020-10-28,184,21000,20,24300,72,14,IT -  CRM Implementation,Suede,Western Europe,Distributor
+79,Phase D - Testing,2021-01-08,123,5600,15,23400,99,9,IT -  CRM Implementation,Suede,Western Europe,Distributor
+79,Phase E - Deployment,2021-02-26,122,66000,3,42500,67,2,IT -  CRM Implementation,Suede,Western Europe,Distributor
+79,Phase F - Post-deployment,2021-05-03,172,2800,23,2900,108,15,IT -  CRM Implementation,Suede,Western Europe,Distributor
+80,Phase A - Initiation,2020-02-23,159,700,6,800,138,4,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+80,Phase B - Preparation,2020-04-02,186,16100,15,19500,133,9,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+80,Phase C - Development,2020-05-05,198,21000,12,23000,141,7,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+80,Phase D - Testing,2020-09-23,101,5600,32,25500,131,18,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+80,Phase E - Deployment,2021-03-12,170,71000,13,24800,70,8,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+80,Phase F - Post-deployment,2021-05-21,131,2800,4,3200,83,2,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+81,Phase A - Initiation,2020-05-28,113,700,13,900,138,8,IT -  CRM Implementation,Norvege,Western Europe,Distributor
+81,Phase B - Preparation,2020-10-13,48,16100,19,19300,50,11,IT -  CRM Implementation,Norvege,Western Europe,Distributor
+81,Phase C - Development,2020-12-02,1,21000,1,24400,5,1,IT -  CRM Implementation,Norvege,Western Europe,Distributor
+81,Phase D - Testing,2021-05-03,53,5600,30,18500,63,17,IT -  CRM Implementation,Norvege,Western Europe,Distributor
+81,Phase E - Deployment,2021-10-13,168,123000,27,51600,125,17,IT -  CRM Implementation,Norvege,Western Europe,Distributor
+81,Phase F - Post-deployment,2021-10-25,185,2800,31,3400,121,21,IT -  CRM Implementation,Norvege,Western Europe,Distributor
+82,Phase A - Initiation,2020-04-20,63,700,19,700,65,13,IT -  CRM Implementation,Suisse,Western Europe,Affiliate
+82,Phase B - Preparation,2020-06-24,174,16100,31,16400,163,18,IT -  CRM Implementation,Suisse,Western Europe,Affiliate
+82,Phase C - Development,2020-07-07,20,21000,29,21800,13,19,IT -  CRM Implementation,Suisse,Western Europe,Affiliate
+82,Phase D - Testing,2020-11-18,102,5600,5,23300,102,3,IT -  CRM Implementation,Suisse,Western Europe,Affiliate
+82,Phase E - Deployment,2021-02-28,58,66000,23,41900,37,14,IT -  CRM Implementation,Suisse,Western Europe,Affiliate
+82,Phase F - Post-deployment,2021-04-05,194,2800,28,2700,104,16,IT -  CRM Implementation,Suisse,Western Europe,Affiliate
+83,Phase A - Initiation,2020-03-07,41,200,20,300,43,12,IT -  CRM Implementation,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+83,Phase B - Preparation,2020-07-14,124,5400,18,5200,100,12,IT -  CRM Implementation,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+83,Phase C - Development,2020-07-24,185,7000,21,7500,140,14,IT -  CRM Implementation,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+83,Phase D - Testing,2020-09-02,112,1900,29,18600,121,17,IT -  CRM Implementation,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+83,Phase E - Deployment,2021-01-01,81,62000,22,20300,76,13,IT -  CRM Implementation,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+83,Phase F - Post-deployment,2021-06-05,174,900,7,1000,110,4,IT -  CRM Implementation,Cote d'Ivoire,Central/Eastern Europe-Middle East-Africa,Distributor
+84,Phase A - Initiation,2020-01-27,191,200,7,200,63,5,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+84,Phase B - Preparation,2020-03-31,46,5400,8,5000,52,6,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+84,Phase C - Development,2020-08-30,109,7000,31,6500,138,17,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+84,Phase D - Testing,2021-01-15,30,1900,9,13800,53,5,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+84,Phase E - Deployment,2021-07-12,5,59000,17,56200,12,9,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+84,Phase F - Post-deployment,2021-11-11,115,900,12,900,135,7,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+85,Phase A - Initiation,2020-03-14,187,400,21,400,82,14,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+85,Phase B - Preparation,2020-06-04,76,8100,4,9200,96,3,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+85,Phase C - Development,2020-10-17,31,10500,27,12700,11,18,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+85,Phase D - Testing,2021-02-12,123,2800,29,22100,146,18,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+85,Phase E - Deployment,2021-07-07,109,70000,25,41100,135,16,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+85,Phase F - Post-deployment,2021-11-19,197,1400,26,1600,172,15,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+86,Phase A - Initiation,2020-01-13,36,200,18,300,64,10,IT -  CRM Implementation,France,Western Europe,Affiliate
+86,Phase B - Preparation,2020-03-29,193,5400,10,6400,128,7,IT -  CRM Implementation,France,Western Europe,Affiliate
+86,Phase C - Development,2020-08-04,109,7000,30,7400,125,20,IT -  CRM Implementation,France,Western Europe,Affiliate
+86,Phase D - Testing,2020-12-07,76,1900,8,20000,53,6,IT -  CRM Implementation,France,Western Europe,Affiliate
+86,Phase E - Deployment,2021-01-29,92,108000,6,44000,74,4,IT -  CRM Implementation,France,Western Europe,Affiliate
+86,Phase F - Post-deployment,2021-07-01,139,900,3,1100,132,2,IT -  CRM Implementation,France,Western Europe,Affiliate
+87,Phase A - Initiation,2020-03-08,112,200,4,200,83,4,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+87,Phase B - Preparation,2020-05-30,50,5400,13,5100,19,12,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+87,Phase C - Development,2020-09-26,96,7000,14,6500,116,9,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+87,Phase D - Testing,2021-01-20,79,1900,17,20400,101,17,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+87,Phase E - Deployment,2021-06-09,183,69000,16,31900,178,11,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+87,Phase F - Post-deployment,2021-12-04,148,900,15,900,152,14,IT -  CRM Implementation,Serbie,Central/Eastern Europe-Middle East-Africa,Affiliate
+88,Phase A - Initiation,2020-05-02,92,200,30,300,162,26,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+88,Phase B - Preparation,2020-10-11,75,5400,30,7000,103,26,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+88,Phase C - Development,2021-01-22,96,7000,7,8300,59,7,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+88,Phase D - Testing,2021-03-21,108,1900,7,17500,146,6,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+88,Phase E - Deployment,2021-08-14,77,61000,15,57300,60,14,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+88,Phase F - Post-deployment,2021-08-17,57,900,22,1200,79,20,IT -  CRM Implementation,Turquie,Central/Eastern Europe-Middle East-Africa,Distributor
+89,Phase A - Initiation,2020-03-09,20,200,19,300,17,17,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+89,Phase B - Preparation,2020-08-30,149,5400,10,6100,170,9,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+89,Phase C - Development,2021-02-16,103,7000,23,7300,123,20,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+89,Phase D - Testing,2021-03-10,4,1900,18,15900,9,19,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+89,Phase E - Deployment,2021-06-11,152,123000,16,31500,95,14,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+89,Phase F - Post-deployment,2021-09-14,109,900,12,1000,97,10,IT -  CRM Implementation,Grece,Western Europe,Affiliate
+90,Phase A - Initiation,2020-03-10,2,200,3,300,8,3,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+90,Phase B - Preparation,2020-06-04,17,5400,4,6300,17,4,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+90,Phase C - Development,2020-11-27,52,7000,9,7400,75,9,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+90,Phase D - Testing,2021-03-01,60,1900,21,13500,55,20,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+90,Phase E - Deployment,2021-08-03,182,44000,29,33300,151,27,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+90,Phase F - Post-deployment,2021-09-23,96,900,26,1000,131,22,IT -  CRM Implementation,Afrique du Sud,Central/Eastern Europe-Middle East-Africa,Distributor
+91,Phase A - Initiation,2020-03-30,54,200,7,200,46,6,IT -  CRM Implementation,Canada,North and Latin America,Distributor
+91,Phase B - Preparation,2020-05-15,183,5400,25,4900,124,23,IT -  CRM Implementation,Canada,North and Latin America,Distributor
+91,Phase C - Development,2020-09-16,129,7000,18,6900,92,16,IT -  CRM Implementation,Canada,North and Latin America,Distributor
+91,Phase D - Testing,2020-12-17,35,1900,25,20000,58,25,IT -  CRM Implementation,Canada,North and Latin America,Distributor
+91,Phase E - Deployment,2021-03-04,144,89000,32,35700,118,32,IT -  CRM Implementation,Canada,North and Latin America,Distributor
+91,Phase F - Post-deployment,2021-03-22,72,900,19,900,92,17,IT -  CRM Implementation,Canada,North and Latin America,Distributor
+92,Phase A - Initiation,2020-04-19,77,400,13,400,96,12,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+92,Phase B - Preparation,2020-07-24,45,8100,24,8400,33,20,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+92,Phase C - Development,2020-12-04,191,10500,7,11900,164,6,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+92,Phase D - Testing,2021-05-16,102,2800,30,14900,113,26,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+92,Phase E - Deployment,2021-09-06,127,42000,17,21600,139,15,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+92,Phase F - Post-deployment,2021-10-15,126,1400,16,1300,125,14,IT -  CRM Implementation,Pologne,Central/Eastern Europe-Middle East-Africa,Affiliate
+93,Phase A - Initiation,2020-03-22,41,400,8,400,43,8,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+93,Phase B - Preparation,2020-07-25,188,8100,27,10200,104,26,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+93,Phase C - Development,2020-11-06,45,10500,10,12900,60,9,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+93,Phase D - Testing,2021-01-05,159,2800,14,20000,160,13,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+93,Phase E - Deployment,2021-06-13,104,51000,27,36500,132,26,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+93,Phase F - Post-deployment,2021-10-23,28,1400,11,1700,37,10,IT -  CRM Implementation,Danemark,Western Europe,Distributor
+94,Phase A - Initiation,2020-03-02,121,700,23,700,67,22,IT -  CRM Implementation,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+94,Phase B - Preparation,2020-05-08,16,16100,30,18200,25,29,IT -  CRM Implementation,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+94,Phase C - Development,2020-06-22,110,21000,29,22000,144,25,IT -  CRM Implementation,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+94,Phase D - Testing,2020-12-13,132,5600,10,17600,130,10,IT -  CRM Implementation,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+94,Phase E - Deployment,2021-01-12,83,45000,7,45300,110,7,IT -  CRM Implementation,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+94,Phase F - Post-deployment,2021-01-22,46,2800,6,3100,53,5,IT -  CRM Implementation,Israel,Central/Eastern Europe-Middle East-Africa,Distributor
+95,Phase A - Initiation,2020-04-05,28,400,20,400,45,20,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+95,Phase B - Preparation,2020-07-05,49,8100,30,12300,27,29,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+95,Phase C - Development,2020-11-09,187,10500,29,11400,145,27,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+95,Phase D - Testing,2020-12-24,93,2800,19,18600,85,18,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+95,Phase E - Deployment,2021-03-18,96,86000,19,29700,101,17,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+95,Phase F - Post-deployment,2021-08-29,175,1400,16,1600,102,16,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+96,Phase A - Initiation,2020-05-26,15,400,23,300,22,22,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+96,Phase B - Preparation,2020-08-07,75,8100,14,12400,68,13,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+96,Phase C - Development,2020-10-14,161,10500,15,10300,114,14,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+96,Phase D - Testing,2021-02-05,193,2800,29,15100,100,28,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+96,Phase E - Deployment,2021-05-15,62,123000,24,20200,24,21,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+96,Phase F - Post-deployment,2021-06-08,80,1400,8,1400,78,8,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+97,Phase A - Initiation,2020-02-05,86,400,3,500,60,3,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+97,Phase B - Preparation,2020-04-06,150,8100,29,9400,206,26,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+97,Phase C - Development,2020-04-12,125,10500,9,13900,76,8,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+97,Phase D - Testing,2020-06-27,53,2800,6,14200,80,5,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+97,Phase E - Deployment,2020-09-15,134,47000,26,40800,142,23,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+97,Phase F - Post-deployment,2021-02-04,32,1400,8,1800,23,7,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+98,Phase A - Initiation,2020-02-14,40,400,28,400,42,26,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+98,Phase B - Preparation,2020-08-05,116,8100,27,11100,37,25,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+98,Phase C - Development,2020-09-11,147,10500,17,13800,100,14,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+98,Phase D - Testing,2020-12-20,21,2800,8,18700,40,8,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+98,Phase E - Deployment,2021-02-08,118,32000,13,41900,140,12,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+98,Phase F - Post-deployment,2021-06-27,143,1400,19,1900,144,19,IT -  CRM Implementation,Japon,Asia Pacific,Affiliate
+99,Phase A - Initiation,2020-04-15,64,400,24,400,83,22,IT -  CRM Implementation,Indonesie,Asia Pacific,Distributor
+99,Phase B - Preparation,2020-07-07,32,8100,14,16000,16,14,IT -  CRM Implementation,Indonesie,Asia Pacific,Distributor
+99,Phase C - Development,2020-07-23,130,10500,11,13500,54,9,IT -  CRM Implementation,Indonesie,Asia Pacific,Distributor
+99,Phase D - Testing,2020-09-15,102,2800,31,15400,76,27,IT -  CRM Implementation,Indonesie,Asia Pacific,Distributor
+99,Phase E - Deployment,2020-10-21,134,53000,22,30700,147,19,IT -  CRM Implementation,Indonesie,Asia Pacific,Distributor
+99,Phase F - Post-deployment,2020-10-28,34,1400,5,1600,55,5,IT -  CRM Implementation,Indonesie,Asia Pacific,Distributor
+100,Phase A - Initiation,2020-05-21,115,400,18,400,132,16,IT -  CRM Implementation,Malaysie,Asia Pacific,Affiliate
+100,Phase B - Preparation,2020-06-22,190,8100,16,11900,135,14,IT -  CRM Implementation,Malaysie,Asia Pacific,Affiliate
+100,Phase C - Development,2020-07-07,92,10500,21,9200,157,19,IT -  CRM Implementation,Malaysie,Asia Pacific,Affiliate
+100,Phase D - Testing,2020-12-21,123,2800,5,20200,150,4,IT -  CRM Implementation,Malaysie,Asia Pacific,Affiliate
+100,Phase E - Deployment,2021-05-19,54,68000,17,21800,19,15,IT -  CRM Implementation,Malaysie,Asia Pacific,Affiliate
+100,Phase F - Post-deployment,2021-05-28,32,1400,18,1300,22,18,IT -  CRM Implementation,Malaysie,Asia Pacific,Affiliate
+101,Phase A - Initiation,2020-01-16,121,700,25,700,69,21,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+101,Phase B - Preparation,2020-03-26,109,16100,30,17000,71,29,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+101,Phase C - Development,2020-06-05,175,21000,20,20300,175,18,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+101,Phase D - Testing,2020-11-27,68,5600,6,19400,86,5,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+101,Phase E - Deployment,2021-02-21,2,75000,5,37900,6,5,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+101,Phase F - Post-deployment,2021-04-26,64,2800,10,2800,89,9,IT -  CRM Implementation,Chine,Asia Pacific,Distributor
+102,Phase A - Initiation,2020-03-20,155,400,9,500,65,9,IT -  CRM Implementation,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+102,Phase B - Preparation,2020-05-24,3,8100,1,10100,9,1,IT -  CRM Implementation,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+102,Phase C - Development,2020-06-02,199,10500,15,12900,152,13,IT -  CRM Implementation,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+102,Phase D - Testing,2020-11-01,172,2800,28,20800,141,24,IT -  CRM Implementation,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+102,Phase E - Deployment,2020-12-02,71,62000,12,32800,63,12,IT -  CRM Implementation,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+102,Phase F - Post-deployment,2021-04-30,12,1400,5,1700,8,5,IT -  CRM Implementation,Ile Maurice,Central/Eastern Europe-Middle East-Africa,Distributor
+103,Phase A - Initiation,2020-05-09,9,400,2,400,11,2,IT -  CRM Implementation,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+103,Phase B - Preparation,2020-09-02,5,8100,6,14700,4,5,IT -  CRM Implementation,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+103,Phase C - Development,2020-10-13,1,10500,1,13100,8,1,IT -  CRM Implementation,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+103,Phase D - Testing,2021-01-06,102,2800,13,19800,131,12,IT -  CRM Implementation,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+103,Phase E - Deployment,2021-02-06,175,68000,20,39600,75,19,IT -  CRM Implementation,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+103,Phase F - Post-deployment,2021-04-21,167,1400,24,1900,171,23,IT -  CRM Implementation,La Reunion,Central/Eastern Europe-Middle East-Africa,Affiliate
+104,Phase 1 - Planning,2018-05-12,186,50000,21,49300,163,21,Marketing - Launch of new product,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
+104,Phase 2 - Initiation,2018-06-07,185,100000,27,100700,179,27,Marketing - Launch of new product,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
+104,Phase 3 - Implementation,2018-06-23,72,150000,17,144800,168,17,Marketing - Launch of new product,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
+104,Phase 4 - Manufacturing,2018-12-08,191,450000,4,411700,140,4,Marketing - Launch of new product,Bielorussie,Central/Eastern Europe-Middle East-Africa,Distributor
